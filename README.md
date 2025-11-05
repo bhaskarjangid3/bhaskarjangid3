@@ -2,16 +2,10 @@
   <img width=100% height="250" src="matrix_rain.gif" alt="Matrix Rain Banner">
 </p>
 
-<div style="display: flex; align-items: center; justify-content: center; gap: 20;">
-  <div>
-    <img width=150 src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjBrY3RjeGRldnFsdW43am40b3MzcDN5anp2OXJwNHlzdWJxMXBlZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/y0fqIesjtRHjAQYAo6/giphy.gif">
-  </div>
-  <div>
-    <img src="https://placehold.co/15x15/0f0/0f0.png">
-  </div>
-  <div>
-    <img width=150 src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnF2aWcyOTRkb3I1MnJjd2VsaW15dDQ4Zm5zczgzMWYwNHdxOGUxMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/f1ct6STeUQ2N36Cmks/giphy.gif">
-  </div>
+<div align="center">
+  <img width="150" src="https://media2.giphy.com/media/y0fqIesjtRHjAQYAo6/giphy.gif"> &nbsp;&nbsp;&nbsp;
+  <img src="https://placehold.co/15x15/0f0/0f0.png"> &nbsp;&nbsp;&nbsp;
+  <img width="150" src="https://media2.giphy.com/media/f1ct6STeUQ2N36Cmks/giphy.gif">
 </div>
 
 <div align="center">
